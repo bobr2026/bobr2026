@@ -25,7 +25,8 @@
 - 📖 [**Читать полный кейс и документацию**](https://github.com/bobr2026/portfolio-productivity-desktop-app/blob/main/README.md)
 
 ---
-
+### 📦 [Tauri_desktop_tasks_widget](https://github.com/bobr2026/tauri_desktop_tasks_widget)
+> *простой проект вайбкодинга на вечер для себя*
 ## 📬 Связаться со мной
 
 - **Telegram:** [@T90m3569]
